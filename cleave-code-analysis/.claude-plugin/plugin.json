@@ -1,0 +1,10 @@
+{
+  "name": "cleave-code-analysis",
+  "version": "0.1.0",
+  "description": "Adversarial code analysis using cleave - identify bugs, security issues, and code quality problems in full codebases or branch changes",
+  "author": {
+    "name": "Phaedrus",
+    "email": "phaedrus1992x@gmail.com"
+  },
+  "keywords": ["code-analysis", "security", "quality", "adversarial", "cleave"]
+}
